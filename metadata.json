@@ -1,0 +1,7 @@
+{
+  "name": "TalkTok",
+  "description": "A voice-based interview practice app powered by Gemini 3. Upload your resume, pick a role, and get instant feedback on your spoken answers.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
